@@ -1,0 +1,11 @@
+# Generated KLEE build products and timestamped output.
+build/
+klee-out/
+
+# Python bytecode generated while creating the report.
+__pycache__/
+tools/__pycache__/
+
+# Local operating-system files and duplicate stale reports.
+.DS_Store
+reports/klee-results-1.md
