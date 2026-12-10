@@ -358,10 +358,4 @@ runner writes `reports/klee-results.md`, containing actual `*.assert.err`
 reports and matching `ktest-tool` output.
 
 
-## Limitations and future work
-
-QueryGuard does not prove correctness of arbitrary KQL parsing, LLM intent
-interpretation, database configuration, shared-table row-level policies, or
-the completeness of a real enterprise data-classification catalog. It verifies
-that the modeled workflow enforces the listed policies for its bounded,
-tenant-segregated source catalog.
+**DukeGPT was used to help refine the idea during implementation, helped generate scripts, and also assisted in creating the quick interpretation of the KLEE results.**
